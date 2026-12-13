@@ -8,6 +8,7 @@ public class TestDataSetup {
         boolean verificationStatus = true;
         System.out.println(env);
         System.out.println(clientID);
+        System.out.println(clientEmail);
         System.out.println(balance);
         System.out.println(verificationStatus);
 
