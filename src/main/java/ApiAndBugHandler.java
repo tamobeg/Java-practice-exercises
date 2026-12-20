@@ -5,7 +5,7 @@ public class ApiAndBugHandler {
 
         int statusCode = 403; // Part A
 
-        switch (statusCode){
+        switch (statusCode) {
             case 200:
                 System.out.println("PASS: OK");
                 break;
@@ -26,7 +26,7 @@ public class ApiAndBugHandler {
         String severity = "high";  // Part B
         String newSeveruty = severity.toUpperCase();
 
-        switch (newSeveruty){
+        switch (newSeveruty) {
             case "CRITICAL":
             case "bLOCKER":
                 System.out.println("Release Blocked!");
